@@ -3,10 +3,6 @@ Welcome to the capella-studio wiki!
 
 # Documentation
 
-## Installation and Uninstallation
-
-[Installation and Uninstallation](https://github.com/eclipse/capella-textual-editor/blob/master/plugins/org.polarsys.capella.scenario.editor.doc/html/Installation%20and%20Uninstall.mediawiki)
-
 ## Release Notes
 
 [What's new](https://github.com/eclipse/capella-studio/tree/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/Release%20notes/Whatsnew.mediawiki)
