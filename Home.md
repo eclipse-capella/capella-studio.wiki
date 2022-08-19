@@ -21,5 +21,4 @@ Welcome to the capella-studio wiki!
 
 [Viewpoint Development](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/viewpointdevelopment.mediawiki)
 
-###Tutorials###
-* [Tutorials](https://github.com/eclipse/capella-studio/wiki/Tutorials)
+[Tutorials](https://github.com/eclipse/capella-studio/wiki/Tutorials)
