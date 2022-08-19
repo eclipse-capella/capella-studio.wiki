@@ -14,5 +14,8 @@
 | 🗑 [Delete](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Delete.md) | How to delete additional elements |
 | :heavy_check_mark: [Write JUnits](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Write-Junit.md) | Lessons on how to write some Junit |
 | 📆 [Migration](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Migration.md) | See how to contribute to the migration of model files. |
-| :hammer: [Groovy scripts](https://github.com/eclipse/capella-tools/wiki#start-with-scripts) | See samples for Groovy scripts. |
+| 🔢  [Project Explorer Filters](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Project-Explorer-Filters.mediawiki) | See how to add project explorer filters. |
+| 🗄️  [Diagram Layers](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Diagram-Layers.mediawiki) | See how to add project explorer filters. |
+| 🦅 [Activity Explorer](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Activity-Explorer.mediawiki) | See how to customize Activity Explorer. |
+
 
