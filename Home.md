@@ -20,3 +20,6 @@ Welcome to the capella-studio wiki!
 [Introduction](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/introduction.mediawiki)
 
 [Viewpoint Development](https://github.com/eclipse/capella-studio/blob/master-doc/doc/plugins/org.polarsys.capella.studio.doc/html/extension/viewpointdevelopment.mediawiki)
+
+###Tutorials###
+* [Tutorials](https://github.com/eclipse/capella-studio/wiki/Tutorials)
