@@ -3,7 +3,7 @@
 | :fire: [Create Addons](https://github.com/eclipse/capella-studio/blob/master/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Create-Addons.md) |  First steps to create an addon |
 | :bookmark_tabs: [Add a Menu](https://github.com/eclipse/capella-studio/blob/master/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Add-Menu.md) |    Add a menu on the right click menu, to edit elements   |
 | :pencil2: [Access and Edit elements](https://github.com/eclipse/capella-studio/blob/master/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Edit.md) | Main API and how to edit elements |
-| :factory: [Metamodel](https://github.com/eclipse/capella/wiki/Metamodel) | Capella concepts / Concepts API |
+| :factory: [Capella concepts / Concepts API](https://github.com/eclipse/capella/wiki/Metamodel) | Capella concepts / Concepts API / Metamodel |
 | :telescope: [Viewpoint Development](https://github.com/eclipse/capella-studio/blob/master/doc/plugins/org.polarsys.capella.studio.doc/html/extension/viewpointdevelopment.mediawiki) | Enrich/Extends Capella concepts creating Viewpoints |
 | :running: [Query (Semantic Browser / Mass Visualization)](https://github.com/eclipse/capella-studio/blob/master/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Semantic-Browser.md) | Lessons on using and extending the Semantic Browser, and its connected component Mass Visualization|
 | :ballot_box_with_check: [Validation Rules](https://github.com/eclipse/capella-studio/blob/master/doc/plugins/org.polarsys.capella.studio.doc/html/extension/tutorials/Validation-Rules.md) | Lessons on using and extending the Validation Rules. |
